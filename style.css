@@ -1,0 +1,30 @@
+.container {background-color: rgb(177, 112, 238);
+    display:flex; /*Ativa o flexbox*/
+    height:300px;
+    flex-direction: row ;
+  /* gap ele te da um espaçamento em os conteudos no itens do display flex*/
+    justify-content: space-evenly; /*ele alinha o conteudo que estar dentro dele, ou seja, do display flex dos itens
+
+    justify content: variações
+     center= alinhamento centralizado no eixo principal
+     flex-end= alinhamento no final do eixo principal
+     flex-start= alinhamento no começo do eixo principal*/
+     gap: 20px;
+     /*space-between= alinhamento e espaçamento entre os itens por isso o a  e o g ficam colados no final*/
+    /* space-around ele coloca um pequeno espaçamento ao redor do item, colocando no a é no g eles descolam -MAS ficam menores os espaçamentos*/
+    /*ela tem um espaçamento maior pq pega o espaçamento dos dois itens around*/ 
+
+    /* around= é o espaçamento ao redor dos itens*/
+
+    /* evenly- agora o espaçamento é igual em tamanho para fora dos itens*/
+    align-items: stretch; /*ele é o alinhamento do eixo trasversal. fica no  centro do container, colocando todos os itens em centro, como no siter se aplicando os outros alinhamenbtos, como o around, ou o felx-stard ou o end, que ficam no topo, ou fianl, do container*/ 
+    /*stretch= esticou para pegar todo o eixo trasversal*/
+
+}
+
+.item{
+    padding: 30px;
+    border: 1px solid rgb(40, 22, 56);
+/* flex autio ele adapta o conteudo com o container pai, obrindo sua cor*/
+}
+
